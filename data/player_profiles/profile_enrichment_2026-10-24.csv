@@ -485,3 +485,8 @@ player_hg_munsey,George Munsey,batting_hand,Left,Wikipedia; IPL profile,correcte
 player_hg_munsey,George Munsey,bowling_type,Medium Pace,Wikipedia; IPL profile,corrected profile row 2026-11-17 (was Nepal/Right/blank; unsourced)
 player_hg_munsey,George Munsey,bowling_arm,Right,Wikipedia; IPL profile,corrected profile row 2026-11-17 (was Nepal/Right/blank; unsourced)
 player_hg_munsey,George Munsey,date_of_birth,1993-02-21,Wikipedia; IPL profile,corrected profile row 2026-11-17 (was Nepal/Right/blank; unsourced)
+player_ali_sheikh,Ali Sheikh,country,USA,"ESPNcricinfo profile; Cricbuzz profile",new profile row
+player_ali_sheikh,Ali Sheikh,batting_hand,Left,"ESPNcricinfo profile; Cricbuzz profile",new profile row
+player_ali_sheikh,Ali Sheikh,bowling_type,Spin,"ESPNcricinfo profile; Cricbuzz profile",new profile row
+player_ali_sheikh,Ali Sheikh,bowling_arm,Left,"ESPNcricinfo profile; Cricbuzz profile",new profile row
+player_ali_sheikh,Ali Sheikh,date_of_birth,2003-02-23,"ESPNcricinfo profile; Cricbuzz profile",new profile row

@@ -108,6 +108,7 @@ player_a_tripathi,Aakash Tripathi,cbba9e4e,A Tripathi,exact,Lumbini Lions,Batter
 player_aasif_sheikh,Aasif Sheikh,dcbea954,Aasif Sheikh,exact,Lumbini Lions,Wicketkeeper,s3_roster.playing_role,Right,Non-bowler,,2001-06-22,25.3,Nepal,False,single-form,
 player_abhishesh_gautam,Abhishesh Gautam,0baa5518,Abhishesh Gautam,exact,Lumbini Lions,Bowler,s3_roster.playing_role,Right,Spin,Left,2002-05-03,24.5,Nepal,False,single-form,
 player_ajay_chauhan,Ajay Chauhan,,,,Lumbini Lions,Bowler,s3_roster.playing_role,Right,Spin,Left,2003-03-24,23.6,Nepal,False,single-form,cricsheet_registry_id
+player_ali_sheikh,Ali Sheikh,fa4f5a0b,Ali Sheikh,exact,Lumbini Lions,All-rounder,s3_roster.playing_role,Left,Spin,Left,2003-02-23,23.7,USA,True,single-form,
 player_a_yadav,Arniko Prasad Yadav,b564b5e6,A Yadav,exact,Lumbini Lions,All-rounder,s3_roster.playing_role,Right,Medium Pace,Left,1993-05-17,33.4,Nepal,False,confirmed,
 player_djm_short,D'Arcy Short,1a156c88,DJM Short,exact,Lumbini Lions,Batter,s3_roster.playing_role,Right,Pace,Left,1990-08-09,36.2,Australia,True,confirmed,
 player_d_nath,Dilip Nath,d019608b,D Nath,exact,Lumbini Lions,Wicketkeeper,s3_roster.playing_role,Right,Non-bowler,,2004-02-28,22.7,Nepal,False,confirmed,
