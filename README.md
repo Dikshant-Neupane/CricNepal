@@ -84,6 +84,9 @@ Last updated: Saturday 21 November 2026, 09:03 NPT
 
 ## Prediction API (FastAPI on Vercel)
 
+Live: https://cricnepal-api.vercel.app (`/health`, `/model`,
+`/metrics`, `POST /predict`).
+
 The champion blend is also served as a small HTTP API (`api/`):
 `GET /health`, `GET /model` (honest model card), `GET /metrics`
 (Prometheus text), `POST /predict {team_a, team_b, xi_a?, xi_b?}`
