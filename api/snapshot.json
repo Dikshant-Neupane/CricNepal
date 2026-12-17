@@ -1,0 +1,1144 @@
+{
+ "model_version": "v1.1",
+ "exported_at": "2026-12-17",
+ "data_as_of": "2026-11-03",
+ "ratings_basis": "canonical+provisional",
+ "blend": {
+  "w_elo": 0.5,
+  "k_xi": 2.0,
+  "temperature_T": 0.7496,
+  "clip": [
+   0.05,
+   0.95
+  ]
+ },
+ "teams": {
+  "Biratnagar Kings": 1491.2,
+  "Chitwan Rhinos": 1484.1,
+  "Janakpur Bolts": 1454.2,
+  "Karnali Yaks": 1477.2,
+  "Kathmandu Gorkhas": 1510.1,
+  "Lumbini Lions": 1550.1,
+  "Pokhara Avengers": 1460.3,
+  "Sudurpaschim Royals": 1572.8
+ },
+ "expected_xi": {
+  "Biratnagar Kings": [
+   "player_lokesh_bam",
+   "player_s_lamichhane",
+   "player_charith_asalanka",
+   "player_andre_russell",
+   "player_subash_bhandari",
+   "player_basir_ahamad",
+   "player_n_saud",
+   "player_dilsad_ali",
+   "player_prajwal_thapa",
+   "player_sujan_thapaliya",
+   "player_aprajit_poudel"
+  ],
+  "Chitwan Rhinos": [
+   "player_k_mishara",
+   "player_sikandar_raza",
+   "player_rs_bopara",
+   "player_kaleem_sana",
+   "player_r_kumar",
+   "player_salahuddin_khan",
+   "player_kushal_malla",
+   "player_ashok_dhami",
+   "player_a_saud",
+   "player_mousom_dhakal",
+   "player_b_yadav"
+  ],
+  "Janakpur Bolts": [
+   "player_kusal_perera",
+   "player_parvez_hossain_emon",
+   "player_ht_tector",
+   "player_harmeet_singh",
+   "player_as_routela",
+   "player_a_mahata",
+   "player_ln_rajbanshi",
+   "player_b_aagri",
+   "player_ak_sah",
+   "player_aashutosh_pandey",
+   "player_bishal_kumar_patel"
+  ],
+  "Karnali Yaks": [
+   "player_sahibzada_farhan",
+   "player_da_miller",
+   "player_bp_sharma",
+   "player_gulsan_jha",
+   "player_p_sarraf",
+   "player_sachin_sharma",
+   "player_diwan_pun",
+   "player_jishan_alam",
+   "player_mrj_watt",
+   "player_sompal_kami",
+   "player_deepak_dumre"
+  ],
+  "Kathmandu Gorkhas": [
+   "player_sd_heazlett",
+   "player_david_warner",
+   "player_shahab_alam",
+   "player_wg_bosisto",
+   "player_b_sharki",
+   "player_karan_kc",
+   "player_mohammad_aadil_alam",
+   "player_santosh_yadav",
+   "player_suryanshu_koirala",
+   "player_dev_shah",
+   "player_s_patel"
+  ],
+  "Lumbini Lions": [
+   "player_tr_bhandari",
+   "player_aasif_sheikh",
+   "player_shamim_hossain",
+   "player_abhishesh_gautam",
+   "player_s_jora",
+   "player_rk_paudel",
+   "player_s_malla",
+   "player_g_stewart",
+   "player_n_dickwella",
+   "player_ajay_chauhan",
+   "player_d_adhikari"
+  ],
+  "Pokhara Avengers": [
+   "player_ys_samra",
+   "player_k_bhurtel",
+   "player_mohammad_saifuddin",
+   "player_d_lakshan",
+   "player_bipin_khatri",
+   "player_shakib_al_hasan",
+   "player_bibek_kumar_rana_magar",
+   "player_pratik_pokharel",
+   "player_sunny_bk",
+   "player_bipin_acharya",
+   "player_s_samarawickrama"
+  ],
+  "Sudurpaschim Royals": [
+   "player_hg_munsey",
+   "player_se_rutherford",
+   "player_ds_airee",
+   "player_sa_zaib",
+   "player_sc_kuggeleijn",
+   "player_milan_bohara",
+   "player_aarif_sheikh",
+   "player_tek_rawat",
+   "player_ayub_chand",
+   "player_h_mahara",
+   "player_d_bohara"
+  ]
+ },
+ "players": {
+  "player_andre_russell": {
+   "name": "Andre Russell",
+   "team": "Biratnagar Kings",
+   "bat_index": 1.1356,
+   "bowl_index": 0.892
+  },
+  "player_ad_mathews": {
+   "name": "Angelo Mathews",
+   "team": "Biratnagar Kings",
+   "bat_index": 0.9717,
+   "bowl_index": 0.9879
+  },
+  "player_aprajit_poudel": {
+   "name": "Aprajit Poudel",
+   "team": "Biratnagar Kings",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_basir_ahamad": {
+   "name": "Basir Ahamad",
+   "team": "Biratnagar Kings",
+   "bat_index": 1.0429,
+   "bowl_index": 0.9933
+  },
+  "player_charith_asalanka": {
+   "name": "Charith Asalanka",
+   "team": "Biratnagar Kings",
+   "bat_index": 1.0432,
+   "bowl_index": 0.9783
+  },
+  "player_dilsad_ali": {
+   "name": "Dilsad Ali",
+   "team": "Biratnagar Kings",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_imran_sheikh": {
+   "name": "Imran Sheikh",
+   "team": "Biratnagar Kings",
+   "bat_index": 0.985,
+   "bowl_index": 0.9999
+  },
+  "player_i_udana": {
+   "name": "Isuru Udana",
+   "team": "Biratnagar Kings",
+   "bat_index": 1.0201,
+   "bowl_index": 0.9424
+  },
+  "player_lokesh_bam": {
+   "name": "Lokesh Bam",
+   "team": "Biratnagar Kings",
+   "bat_index": 1.1423,
+   "bowl_index": 0.9972
+  },
+  "player_n_joshi": {
+   "name": "Narayan Joshi",
+   "team": "Biratnagar Kings",
+   "bat_index": 0.9778,
+   "bowl_index": 0.936
+  },
+  "player_n_saud": {
+   "name": "Naren Saud",
+   "team": "Biratnagar Kings",
+   "bat_index": 0.9718,
+   "bowl_index": 1.0208
+  },
+  "player_prajwal_thapa": {
+   "name": "Prajwal Thapa",
+   "team": "Biratnagar Kings",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_p_shrestha": {
+   "name": "Pratik Shrestha",
+   "team": "Biratnagar Kings",
+   "bat_index": 0.9781,
+   "bowl_index": 0.9999
+  },
+  "player_pratis_gc": {
+   "name": "Pratish GC",
+   "team": "Biratnagar Kings",
+   "bat_index": 1.055,
+   "bowl_index": 0.9273
+  },
+  "player_rupesh_singh": {
+   "name": "Rupesh Kumar Singh",
+   "team": "Biratnagar Kings",
+   "bat_index": 1.0058,
+   "bowl_index": 0.8948
+  },
+  "player_s_lamichhane": {
+   "name": "Sandeep Lamichhane",
+   "team": "Biratnagar Kings",
+   "bat_index": 0.9912,
+   "bowl_index": 1.0895
+  },
+  "player_shehan_jayasuriya": {
+   "name": "Shehan Jayasuriya",
+   "team": "Biratnagar Kings",
+   "bat_index": 0.9488,
+   "bowl_index": 0.9999
+  },
+  "player_shubham_ranjane": {
+   "name": "Shubham Ranjane",
+   "team": "Biratnagar Kings",
+   "bat_index": 1.0045,
+   "bowl_index": 0.8748
+  },
+  "player_subash_bhandari": {
+   "name": "Subash Bhandari",
+   "team": "Biratnagar Kings",
+   "bat_index": 0.9739,
+   "bowl_index": 1.0412
+  },
+  "player_sujan_thapaliya": {
+   "name": "Sujan Thapaliya",
+   "team": "Biratnagar Kings",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_a_saud": {
+   "name": "Arjun Saud",
+   "team": "Chitwan Rhinos",
+   "bat_index": 0.9922,
+   "bowl_index": 0.9999
+  },
+  "player_ashok_dhami": {
+   "name": "Ashok Dhami",
+   "team": "Chitwan Rhinos",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_b_yadav": {
+   "name": "Bibek Kumar Yadav",
+   "team": "Chitwan Rhinos",
+   "bat_index": 1.0443,
+   "bowl_index": 0.894
+  },
+  "player_b_rawal": {
+   "name": "Bipin Rawal",
+   "team": "Chitwan Rhinos",
+   "bat_index": 0.9575,
+   "bowl_index": 0.9999
+  },
+  "player_dr_mousley": {
+   "name": "Dan Mousley",
+   "team": "Chitwan Rhinos",
+   "bat_index": 0.9247,
+   "bowl_index": 0.9859
+  },
+  "player_dj_malan": {
+   "name": "Dawid Malan",
+   "team": "Chitwan Rhinos",
+   "bat_index": 0.9975,
+   "bowl_index": 0.9933
+  },
+  "player_deepak_bohara": {
+   "name": "Deepak Bohara",
+   "team": "Chitwan Rhinos",
+   "bat_index": 0.9503,
+   "bowl_index": 1.0011
+  },
+  "player_d_khanal": {
+   "name": "Dev Khanal",
+   "team": "Chitwan Rhinos",
+   "bat_index": 0.9097,
+   "bowl_index": 0.9854
+  },
+  "player_gautam_kc": {
+   "name": "Gautam KC",
+   "team": "Chitwan Rhinos",
+   "bat_index": 1.0,
+   "bowl_index": 0.942
+  },
+  "player_kaleem_sana": {
+   "name": "Kaleem Sana",
+   "team": "Chitwan Rhinos",
+   "bat_index": 1.0085,
+   "bowl_index": 1.0335
+  },
+  "player_ks_airee": {
+   "name": "Kamal Singh Airee",
+   "team": "Chitwan Rhinos",
+   "bat_index": 0.9938,
+   "bowl_index": 0.8771
+  },
+  "player_k_mishara": {
+   "name": "Kamil Mishara",
+   "team": "Chitwan Rhinos",
+   "bat_index": 1.1239,
+   "bowl_index": 0.985
+  },
+  "player_kushal_malla": {
+   "name": "Kushal Malla",
+   "team": "Chitwan Rhinos",
+   "bat_index": 1.0493,
+   "bowl_index": 0.9797
+  },
+  "player_mousom_dhakal": {
+   "name": "Mousom Dhakal",
+   "team": "Chitwan Rhinos",
+   "bat_index": 1.0,
+   "bowl_index": 0.9731
+  },
+  "player_r_kumar": {
+   "name": "Ranjeet Kumar",
+   "team": "Chitwan Rhinos",
+   "bat_index": 0.995,
+   "bowl_index": 1.0305
+  },
+  "player_rs_bopara": {
+   "name": "Ravi Bopara",
+   "team": "Chitwan Rhinos",
+   "bat_index": 1.0702,
+   "bowl_index": 0.9894
+  },
+  "player_r_dhakal": {
+   "name": "Rijan Dhakal",
+   "team": "Chitwan Rhinos",
+   "bat_index": 0.9996,
+   "bowl_index": 0.9414
+  },
+  "player_salahuddin_khan": {
+   "name": "Salahuddin Khan",
+   "team": "Chitwan Rhinos",
+   "bat_index": 1.0361,
+   "bowl_index": 0.9999
+  },
+  "player_sikandar_raza": {
+   "name": "Sikandar Raza",
+   "team": "Chitwan Rhinos",
+   "bat_index": 1.1032,
+   "bowl_index": 0.9833
+  },
+  "player_tom_taylor": {
+   "name": "Tom Taylor",
+   "team": "Chitwan Rhinos",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_usama_mir": {
+   "name": "Usama Mir",
+   "team": "Chitwan Rhinos",
+   "bat_index": 0.9702,
+   "bowl_index": 1.026
+  },
+  "player_a_mahata": {
+   "name": "Aadity Mahata",
+   "team": "Janakpur Bolts",
+   "bat_index": 1.0233,
+   "bowl_index": 0.9691
+  },
+  "player_aashutosh_pandey": {
+   "name": "Aashutosh Pandey",
+   "team": "Janakpur Bolts",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_abhisekh_tiwari": {
+   "name": "Abhisekh Tiwari",
+   "team": "Janakpur Bolts",
+   "bat_index": 0.9601,
+   "bowl_index": 0.9999
+  },
+  "player_as_routela": {
+   "name": "Amar Singh Rautela",
+   "team": "Janakpur Bolts",
+   "bat_index": 1.0362,
+   "bowl_index": 0.9944
+  },
+  "player_ak_sah": {
+   "name": "Anil Kumar Sah",
+   "team": "Janakpur Bolts",
+   "bat_index": 1.0,
+   "bowl_index": 1.0135
+  },
+  "player_b_aagri": {
+   "name": "Bikash Aagri",
+   "team": "Janakpur Bolts",
+   "bat_index": 1.0,
+   "bowl_index": 1.0091
+  },
+  "player_bishal_kumar_patel": {
+   "name": "Bishal Kumar Patel",
+   "team": "Janakpur Bolts",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_bishal_susling": {
+   "name": "Bishal Susling",
+   "team": "Janakpur Bolts",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_harmeet_singh": {
+   "name": "Harmeet Singh",
+   "team": "Janakpur Bolts",
+   "bat_index": 1.0383,
+   "bowl_index": 1.0611
+  },
+  "player_ht_tector": {
+   "name": "Harry Tector",
+   "team": "Janakpur Bolts",
+   "bat_index": 1.092,
+   "bowl_index": 0.9454
+  },
+  "player_jds_neesham": {
+   "name": "Jimmy Neesham",
+   "team": "Janakpur Bolts",
+   "bat_index": 1.1099,
+   "bowl_index": 0.8846
+  },
+  "player_kusal_perera": {
+   "name": "Kusal Perera",
+   "team": "Janakpur Bolts",
+   "bat_index": 1.09,
+   "bowl_index": 0.9999
+  },
+  "player_ln_rajbanshi": {
+   "name": "Lalit Narayan Rajbanshi",
+   "team": "Janakpur Bolts",
+   "bat_index": 0.9542,
+   "bowl_index": 1.0369
+  },
+  "player_mayan_yadav": {
+   "name": "Mayan Yadav",
+   "team": "Janakpur Bolts",
+   "bat_index": 0.919,
+   "bowl_index": 1.0091
+  },
+  "player_moeen_ali": {
+   "name": "Moeen Ali",
+   "team": "Janakpur Bolts",
+   "bat_index": 0.9755,
+   "bowl_index": 1.0329
+  },
+  "player_parvez_hossain_emon": {
+   "name": "Parvez Hossain Emon",
+   "team": "Janakpur Bolts",
+   "bat_index": 1.0859,
+   "bowl_index": 0.9999
+  },
+  "player_rahul_yadav": {
+   "name": "Rahul Yadav",
+   "team": "Janakpur Bolts",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_rit_gautam": {
+   "name": "Rit Gautam",
+   "team": "Janakpur Bolts",
+   "bat_index": 0.9889,
+   "bowl_index": 0.9999
+  },
+  "player_ryan_burl": {
+   "name": "Ryan Burl",
+   "team": "Janakpur Bolts",
+   "bat_index": 1.1063,
+   "bowl_index": 0.9277
+  },
+  "player_saif_hassan": {
+   "name": "Saif Hassan",
+   "team": "Janakpur Bolts",
+   "bat_index": 1.0186,
+   "bowl_index": 0.9856
+  },
+  "player_s_karki": {
+   "name": "Santosh Karki",
+   "team": "Janakpur Bolts",
+   "bat_index": 0.9595,
+   "bowl_index": 0.9999
+  },
+  "player_tr_das": {
+   "name": "Trit Raj Das",
+   "team": "Janakpur Bolts",
+   "bat_index": 0.9513,
+   "bowl_index": 0.9999
+  },
+  "player_akbar_ali": {
+   "name": "Akbar Ali",
+   "team": "Karnali Yaks",
+   "bat_index": 0.94,
+   "bowl_index": 0.9999
+  },
+  "player_ariful_islam": {
+   "name": "Ariful Islam",
+   "team": "Karnali Yaks",
+   "bat_index": 0.9464,
+   "bowl_index": 0.9999
+  },
+  "player_bp_sharma": {
+   "name": "Bipin Sharma",
+   "team": "Karnali Yaks",
+   "bat_index": 0.9789,
+   "bowl_index": 1.0702
+  },
+  "player_da_miller": {
+   "name": "David Miller",
+   "team": "Karnali Yaks",
+   "bat_index": 1.0631,
+   "bowl_index": 0.9999
+  },
+  "player_deepak_dumre": {
+   "name": "Deepak Dumre",
+   "team": "Karnali Yaks",
+   "bat_index": 0.9855,
+   "bowl_index": 0.9999
+  },
+  "player_d_rawat": {
+   "name": "Dipendra Rawat",
+   "team": "Karnali Yaks",
+   "bat_index": 1.001,
+   "bowl_index": 0.9656
+  },
+  "player_diwan_pun": {
+   "name": "Diwan Pun",
+   "team": "Karnali Yaks",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_gulsan_jha": {
+   "name": "Gulshan Jha",
+   "team": "Karnali Yaks",
+   "bat_index": 1.1244,
+   "bowl_index": 0.9172
+  },
+  "player_hussain_talat": {
+   "name": "Hussain Talat",
+   "team": "Karnali Yaks",
+   "bat_index": 0.9623,
+   "bowl_index": 0.9553
+  },
+  "player_jishan_alam": {
+   "name": "Jishan Alam",
+   "team": "Karnali Yaks",
+   "bat_index": 0.9987,
+   "bowl_index": 0.9872
+  },
+  "player_mrj_watt": {
+   "name": "Mark Watt",
+   "team": "Karnali Yaks",
+   "bat_index": 1.1198,
+   "bowl_index": 0.9334
+  },
+  "player_nk_yadav": {
+   "name": "Nandan Yadav",
+   "team": "Karnali Yaks",
+   "bat_index": 1.0507,
+   "bowl_index": 0.9298
+  },
+  "player_p_sarraf": {
+   "name": "Pawan Sarraf",
+   "team": "Karnali Yaks",
+   "bat_index": 1.0185,
+   "bowl_index": 1.0085
+  },
+  "player_sachin_sharma": {
+   "name": "Sachin Sharma",
+   "team": "Karnali Yaks",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_sahibzada_farhan": {
+   "name": "Sahibzada Farhan",
+   "team": "Karnali Yaks",
+   "bat_index": 1.1697,
+   "bowl_index": 0.9999
+  },
+  "player_s_kansakar": {
+   "name": "Shubh Kansakar",
+   "team": "Karnali Yaks",
+   "bat_index": 0.9485,
+   "bowl_index": 0.9999
+  },
+  "player_sompal_kami": {
+   "name": "Sompal Kami",
+   "team": "Karnali Yaks",
+   "bat_index": 1.0478,
+   "bowl_index": 0.9172
+  },
+  "player_surya_tamang": {
+   "name": "Surya Tamang",
+   "team": "Karnali Yaks",
+   "bat_index": 0.9698,
+   "bowl_index": 0.9791
+  },
+  "player_ubs_thakuri": {
+   "name": "Unish Bikram Singh Thakuri",
+   "team": "Karnali Yaks",
+   "bat_index": 0.979,
+   "bowl_index": 0.9984
+  },
+  "player_y_khatri": {
+   "name": "Yuvraj Khatri",
+   "team": "Karnali Yaks",
+   "bat_index": 0.9829,
+   "bowl_index": 0.9434
+  },
+  "player_b_sharki": {
+   "name": "Bhim Sharki",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 1.0166,
+   "bowl_index": 1.0081
+  },
+  "player_david_warner": {
+   "name": "David Warner",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 1.0659,
+   "bowl_index": 0.9999
+  },
+  "player_dayanand_mandal": {
+   "name": "Dayanand Mandal",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_dev_shah": {
+   "name": "Dev Shah",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_harishankar_shah": {
+   "name": "Harishankar Shah",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_jahandad_khan": {
+   "name": "Jahandad Khan",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 1.0303,
+   "bowl_index": 0.8783
+  },
+  "player_karan_kc": {
+   "name": "Karan KC",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 1.1036,
+   "bowl_index": 0.9004
+  },
+  "player_krishna_paudel": {
+   "name": "Krishna Paudel",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_mohammad_aadil_alam": {
+   "name": "Mohammad Aadil Alam",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 1.0622,
+   "bowl_index": 0.9431
+  },
+  "player_prashiddha_jaisi": {
+   "name": "Prashiddha Jaisi",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_rashid_khan": {
+   "name": "Rashid Khan",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 0.8869,
+   "bowl_index": 0.9235
+  },
+  "player_ripon_mondol": {
+   "name": "Ripon Mondol",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 0.9805,
+   "bowl_index": 0.8746
+  },
+  "player_sahan_arachchige": {
+   "name": "Sahan Arachchige",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 0.9676,
+   "bowl_index": 0.9847
+  },
+  "player_s_patel": {
+   "name": "Sahil Patel",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 0.9677,
+   "bowl_index": 0.9999
+  },
+  "player_sd_heazlett": {
+   "name": "Sam Heazlett",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 1.0852,
+   "bowl_index": 0.9583
+  },
+  "player_santosh_yadav": {
+   "name": "Santosh Yadav",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 0.9998,
+   "bowl_index": 1.0164
+  },
+  "player_shahab_alam": {
+   "name": "Shahab Alam",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 0.9394,
+   "bowl_index": 1.0808
+  },
+  "player_smit_patel": {
+   "name": "Smit Patel",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 0.9247,
+   "bowl_index": 0.9999
+  },
+  "player_sonu_devkota": {
+   "name": "Sonu Devkota",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_s_maharjan": {
+   "name": "Sumit Maharjan",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 0.9239,
+   "bowl_index": 0.9999
+  },
+  "player_suryanshu_koirala": {
+   "name": "Suryanshu Koirala",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_wg_bosisto": {
+   "name": "Will Bosisto",
+   "team": "Kathmandu Gorkhas",
+   "bat_index": 0.9952,
+   "bowl_index": 1.0589
+  },
+  "player_a_tripathi": {
+   "name": "Aakash Tripathi",
+   "team": "Lumbini Lions",
+   "bat_index": 0.8799,
+   "bowl_index": 0.9999
+  },
+  "player_aasif_sheikh": {
+   "name": "Aasif Sheikh",
+   "team": "Lumbini Lions",
+   "bat_index": 1.108,
+   "bowl_index": 0.9999
+  },
+  "player_abhishesh_gautam": {
+   "name": "Abhishesh Gautam",
+   "team": "Lumbini Lions",
+   "bat_index": 0.9901,
+   "bowl_index": 1.0728
+  },
+  "player_ajay_chauhan": {
+   "name": "Ajay Chauhan",
+   "team": "Lumbini Lions",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_ali_sheikh": {
+   "name": "Ali Sheikh",
+   "team": "Lumbini Lions",
+   "bat_index": 0.9554,
+   "bowl_index": 1.0084
+  },
+  "player_a_yadav": {
+   "name": "Arniko Prasad Yadav",
+   "team": "Lumbini Lions",
+   "bat_index": 0.9635,
+   "bowl_index": 1.0032
+  },
+  "player_djm_short": {
+   "name": "D'Arcy Short",
+   "team": "Lumbini Lions",
+   "bat_index": 0.996,
+   "bowl_index": 0.9366
+  },
+  "player_d_nath": {
+   "name": "Dilip Nath",
+   "team": "Lumbini Lions",
+   "bat_index": 0.9435,
+   "bowl_index": 0.9999
+  },
+  "player_d_adhikari": {
+   "name": "Dinesh Adhikari",
+   "team": "Lumbini Lions",
+   "bat_index": 1.0566,
+   "bowl_index": 0.954
+  },
+  "player_d_gupta": {
+   "name": "Durgesh Gupta",
+   "team": "Lumbini Lions",
+   "bat_index": 1.0007,
+   "bowl_index": 0.9396
+  },
+  "player_g_stewart": {
+   "name": "Grant Stewart",
+   "team": "Lumbini Lions",
+   "bat_index": 1.1256,
+   "bowl_index": 0.886
+  },
+  "player_k_mahato": {
+   "name": "Kishore Mahato",
+   "team": "Lumbini Lions",
+   "bat_index": 0.9489,
+   "bowl_index": 0.9623
+  },
+  "player_n_dickwella": {
+   "name": "Niroshan Dickwella",
+   "team": "Lumbini Lions",
+   "bat_index": 1.0138,
+   "bowl_index": 0.9999
+  },
+  "player_rk_paudel": {
+   "name": "Rohit Paudel",
+   "team": "Lumbini Lions",
+   "bat_index": 1.0599,
+   "bowl_index": 1.0184
+  },
+  "player_r_trumpelmann": {
+   "name": "Ruben Trumpelmann",
+   "team": "Lumbini Lions",
+   "bat_index": 1.1148,
+   "bowl_index": 0.8448
+  },
+  "player_sc_van_schalkwyk": {
+   "name": "Shadley van Schalkwyk",
+   "team": "Lumbini Lions",
+   "bat_index": 0.947,
+   "bowl_index": 0.8962
+  },
+  "player_shamim_hossain": {
+   "name": "Shamim Hossain",
+   "team": "Lumbini Lions",
+   "bat_index": 1.1192,
+   "bowl_index": 0.9703
+  },
+  "player_s_malla": {
+   "name": "Sher Malla",
+   "team": "Lumbini Lions",
+   "bat_index": 1.011,
+   "bowl_index": 1.0326
+  },
+  "player_s_jora": {
+   "name": "Sundeep Jora",
+   "team": "Lumbini Lions",
+   "bat_index": 1.0549,
+   "bowl_index": 0.9975
+  },
+  "player_tr_bhandari": {
+   "name": "Tilak Raj Bhandari",
+   "team": "Lumbini Lions",
+   "bat_index": 0.9814,
+   "bowl_index": 1.1361
+  },
+  "player_aakash_chand": {
+   "name": "Aakash Chand",
+   "team": "Pokhara Avengers",
+   "bat_index": 0.9848,
+   "bowl_index": 0.845
+  },
+  "player_a_gharti": {
+   "name": "Arjun Gharti",
+   "team": "Pokhara Avengers",
+   "bat_index": 0.9486,
+   "bowl_index": 0.9999
+  },
+  "player_arjun_kumal": {
+   "name": "Arjun Kumal",
+   "team": "Pokhara Avengers",
+   "bat_index": 0.9415,
+   "bowl_index": 0.9999
+  },
+  "player_bibek_kumar_rana_magar": {
+   "name": "Bibek Kumar Rana Magar",
+   "team": "Pokhara Avengers",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_bipin_acharya": {
+   "name": "Bipin Acharya",
+   "team": "Pokhara Avengers",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_bipin_khatri": {
+   "name": "Bipin Khatri",
+   "team": "Pokhara Avengers",
+   "bat_index": 0.9779,
+   "bowl_index": 1.0393
+  },
+  "player_chamika_karunaratne": {
+   "name": "Chamika Karunaratne",
+   "team": "Pokhara Avengers",
+   "bat_index": 1.0311,
+   "bowl_index": 0.8922
+  },
+  "player_d_lakshan": {
+   "name": "Dhananjaya Lakshan",
+   "team": "Pokhara Avengers",
+   "bat_index": 1.0109,
+   "bowl_index": 1.0331
+  },
+  "player_d_kharel": {
+   "name": "Dinesh Kharel",
+   "team": "Pokhara Avengers",
+   "bat_index": 0.9558,
+   "bowl_index": 0.9806
+  },
+  "player_k_thagunna": {
+   "name": "Kiran Thagunna",
+   "team": "Pokhara Avengers",
+   "bat_index": 0.93,
+   "bowl_index": 0.9975
+  },
+  "player_k_bhurtel": {
+   "name": "Kushal Bhurtel",
+   "team": "Pokhara Avengers",
+   "bat_index": 1.2451,
+   "bowl_index": 0.93
+  },
+  "player_mahedi_hasan": {
+   "name": "Mahedi Hasan",
+   "team": "Pokhara Avengers",
+   "bat_index": 1.0413,
+   "bowl_index": 0.9739
+  },
+  "player_mohammad_saifuddin": {
+   "name": "Mohammad Saifuddin",
+   "team": "Pokhara Avengers",
+   "bat_index": 1.1344,
+   "bowl_index": 0.9278
+  },
+  "player_pratik_pokharel": {
+   "name": "Pratik Pokharel",
+   "team": "Pokhara Avengers",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_ramesh_mendis": {
+   "name": "Ramesh Mendis",
+   "team": "Pokhara Avengers",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_s_samarawickrama": {
+   "name": "Sadeera Samarawickrama",
+   "team": "Pokhara Avengers",
+   "bat_index": 0.9664,
+   "bowl_index": 0.9999
+  },
+  "player_s_dhakal": {
+   "name": "Sagar Dhakal",
+   "team": "Pokhara Avengers",
+   "bat_index": 0.9912,
+   "bowl_index": 0.9405
+  },
+  "player_shakib_al_hasan": {
+   "name": "Shakib Al Hasan",
+   "team": "Pokhara Avengers",
+   "bat_index": 0.9918,
+   "bowl_index": 1.0423
+  },
+  "player_s_aryal": {
+   "name": "Sudip Aryal",
+   "team": "Pokhara Avengers",
+   "bat_index": 1.0,
+   "bowl_index": 0.9916
+  },
+  "player_sunny_bk": {
+   "name": "Sunny BK",
+   "team": "Pokhara Avengers",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_ys_samra": {
+   "name": "Yuvraj Samra",
+   "team": "Pokhara Avengers",
+   "bat_index": 1.2382,
+   "bowl_index": 0.9985
+  },
+  "player_aarif_sheikh": {
+   "name": "Aarif Sheikh",
+   "team": "Sudurpaschim Royals",
+   "bat_index": 1.016,
+   "bowl_index": 0.9474
+  },
+  "player_a_bohara": {
+   "name": "Abinash Bohara",
+   "team": "Sudurpaschim Royals",
+   "bat_index": 0.9595,
+   "bowl_index": 0.9179
+  },
+  "player_a_kharel": {
+   "name": "Anil Kharel",
+   "team": "Sudurpaschim Royals",
+   "bat_index": 0.9881,
+   "bowl_index": 0.951
+  },
+  "player_ayub_chand": {
+   "name": "Ayub Chand",
+   "team": "Sudurpaschim Royals",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_b_bhandari": {
+   "name": "Binod Bhandari",
+   "team": "Sudurpaschim Royals",
+   "bat_index": 0.9786,
+   "bowl_index": 0.9999
+  },
+  "player_bj_mcmullen": {
+   "name": "Brandon McMullen",
+   "team": "Sudurpaschim Royals",
+   "bat_index": 1.0925,
+   "bowl_index": 0.8993
+  },
+  "player_d_bohara": {
+   "name": "Dipak Bohara",
+   "team": "Sudurpaschim Royals",
+   "bat_index": 0.9829,
+   "bowl_index": 0.9999
+  },
+  "player_ds_airee": {
+   "name": "Dipendra Singh Airee",
+   "team": "Sudurpaschim Royals",
+   "bat_index": 1.1781,
+   "bowl_index": 1.0059
+  },
+  "player_fa_allen": {
+   "name": "Fabian Allen",
+   "team": "Sudurpaschim Royals",
+   "bat_index": 1.0253,
+   "bowl_index": 1.0129
+  },
+  "player_hg_munsey": {
+   "name": "George Munsey",
+   "team": "Sudurpaschim Royals",
+   "bat_index": 1.2023,
+   "bowl_index": 0.9912
+  },
+  "player_h_dhami": {
+   "name": "Hemant Dhami",
+   "team": "Sudurpaschim Royals",
+   "bat_index": 0.9613,
+   "bowl_index": 0.9386
+  },
+  "player_h_mahara": {
+   "name": "Hikmat Mahara",
+   "team": "Sudurpaschim Royals",
+   "bat_index": 1.0,
+   "bowl_index": 0.9554
+  },
+  "player_i_pandey": {
+   "name": "Ishan Pandey",
+   "team": "Sudurpaschim Royals",
+   "bat_index": 0.9457,
+   "bowl_index": 0.9737
+  },
+  "player_milan_bohara": {
+   "name": "Milan Bohara",
+   "team": "Sudurpaschim Royals",
+   "bat_index": 1.01,
+   "bowl_index": 1.0048
+  },
+  "player_sachin_bhatt": {
+   "name": "Sachin Bhatta",
+   "team": "Sudurpaschim Royals",
+   "bat_index": 1.0,
+   "bowl_index": 0.9495
+  },
+  "player_sa_zaib": {
+   "name": "Saif Ali Zaib",
+   "team": "Sudurpaschim Royals",
+   "bat_index": 1.073,
+   "bowl_index": 1.0485
+  },
+  "player_sc_kuggeleijn": {
+   "name": "Scott Kuggeleijn",
+   "team": "Sudurpaschim Royals",
+   "bat_index": 1.0239,
+   "bowl_index": 1.0292
+  },
+  "player_se_rutherford": {
+   "name": "Sherfane Rutherford",
+   "team": "Sudurpaschim Royals",
+   "bat_index": 1.1547,
+   "bowl_index": 0.9307
+  },
+  "player_tek_rawat": {
+   "name": "Tek Rawat",
+   "team": "Sudurpaschim Royals",
+   "bat_index": 1.0,
+   "bowl_index": 0.9999
+  },
+  "player_ptm_dabare": {
+   "name": "Thanuka Dabare",
+   "team": "Sudurpaschim Royals",
+   "bat_index": 0.9908,
+   "bowl_index": 0.9999
+  },
+  "player_tharindu_ratnayake": {
+   "name": "Tharindu Ratnayake",
+   "team": "Sudurpaschim Royals",
+   "bat_index": 1.0362,
+   "bowl_index": 1.0019
+  }
+ },
+ "evaluation": {
+  "season": "S2 walk-forward, out-of-sample",
+  "n_matches": 32,
+  "log_loss": 0.689088,
+  "brier": 0.248003,
+  "accuracy": 0.469,
+  "elo_alone_log_loss": 0.688848,
+  "label": "no demonstrated improvement over Elo"
+ }
+}
