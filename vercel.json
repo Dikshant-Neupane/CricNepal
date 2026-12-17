@@ -2,6 +2,5 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "installCommand": "pip install -r api/requirements.txt",
   "regions": ["bom1"],
-  "rewrites": [{ "source": "/(.*)", "destination": "/api/index.py" }],
-  "functions": { "api/index.py": { "maxDuration": 30 } }
+  "functions": { "api/main.py": { "maxDuration": 30 } }
 }
